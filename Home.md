@@ -1,2 +1,2 @@
 Welcome to the FPGAVideoGameConsole wiki!
-FPGA
+FPGA Console with Gamepad
