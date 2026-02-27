@@ -9,6 +9,8 @@
 
 ## Controller Joystick Communication Protocol
 
+## [[Controller Joystick Communication Protocol]] 
+
 ## FPGA vs. Microcontroller
 
 ## VGA (Video Graphics Array)
