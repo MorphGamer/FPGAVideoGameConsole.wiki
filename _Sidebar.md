@@ -11,6 +11,7 @@
 
 ## [[Controller Joystick Communication Protocol]] 
 - [[Controller Joystick Communication Protocol#Documentation]]
+- [[TOC#Table of Contents]]
 - [[Introduction#Introduction]]
 
 ## FPGA vs. Microcontroller
