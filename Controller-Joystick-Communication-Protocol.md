@@ -7,14 +7,6 @@ temporary
 - [Installation](#installation)
 - [Documentation](#documentation)
 
-- [[Introduction]]
-- [[Requirements]]
-- [[Functionality]]
-- [[Installation]]
-- [[Documentation]]
-
-
-
 ## Introduction
 
 ## Requirements
