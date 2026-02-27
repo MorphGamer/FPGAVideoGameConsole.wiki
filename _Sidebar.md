@@ -1,7 +1,7 @@
 # Wiki Topics
 1. test
 
-## Table of Contents
+## Overview
 - [[Controller Joystick Communication Protocol]]
 - [[FPGA vs. Microcontroller]]
 - [[VGA (Video Graphics Array)]]
