@@ -6,6 +6,7 @@
 - [[FPGA vs. Microcontroller]]
 - [[VGA (Video Graphics Array)]]
 - [[Cathode Ray Tube (CRT)]]
+### test
 
 ## Controller Joystick Communication Protocol
  
