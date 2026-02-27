@@ -17,8 +17,6 @@ temporary
 
 ## Introduction
 
-## [[Introduction]]
-
 ## Requirements
 
 ## Functionality
