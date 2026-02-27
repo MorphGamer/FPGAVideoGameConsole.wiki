@@ -8,8 +8,11 @@
 - [[Cathode Ray Tube (CRT)]]
 
 ### [[Controller Joystick Communication Protocol]]
+
 ### [[FPGA vs. Microcontroller]]
+
 ### [[VGA (Video Graphics Array)]]
+
 ### [[Cathode Ray Tube (CRT)]]
 
 
