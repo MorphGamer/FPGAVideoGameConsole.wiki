@@ -12,6 +12,7 @@
 ## [[Controller Joystick Communication Protocol]] 
 - [[Controller Joystick Communication Protocol#Documentation]]
 - [[#Controller Joystick Communication Protocol]]
+- [Controller Joystick Communication Protocol](#Controller-Joystick-Communication-Protocol)
 - [[TOC#Table of Contents]]
 - [[Introduction#Introduction]]
 
