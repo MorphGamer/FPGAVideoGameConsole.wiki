@@ -12,7 +12,7 @@
 
 ## [[Controller Joystick Communication Protocol]] 
 - [Documentation](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/Controller-Joystick-Communication-Protocol#documentation)
-- [Documentation](#documentation)
+- [Documentation](/wiki/Controller-Joystick-Communication-Protocol#documentation)
 - [[TOC#Table of Contents]]
 - [[Introduction#Introduction]]
 
