@@ -10,7 +10,7 @@
 ## Controller Joystick Communication Protocol
 
 ## [[Controller Joystick Communication Protocol]] 
-- [[Controller Joystick Communication Protocol #Documentation]]
+- [[Controller Joystick Communication Protocol#Documentation|test]]
 
 ## FPGA vs. Microcontroller
 
