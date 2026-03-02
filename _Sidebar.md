@@ -16,7 +16,7 @@
 ### [[Cathode Ray Tube (CRT)]]
 
 
-## Controller Joystick Communication Protocol
+## [[Controller Joystick Communication Protocol]]
  
 - [Introduction](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/Controller-Joystick-Communication-Protocol#introduction)
 - [Requirements](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/Controller-Joystick-Communication-Protocol#requirements)
