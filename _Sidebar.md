@@ -1,6 +1,9 @@
 # Wiki Topics
 1. test
 
+<font color="red">This text is red!</font>
+
+
 ## Overview
 - [[Controller Joystick Communication Protocol]]
 - [[FPGA vs. Microcontroller]]
