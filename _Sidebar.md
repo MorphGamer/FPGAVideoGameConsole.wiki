@@ -25,8 +25,8 @@
 - [Installation](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/Controller-Joystick-Communication-Protocol#installation)
 - [Documentation](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/Controller-Joystick-Communication-Protocol#documentation)
 
-## FPGA vs. Microcontroller
+## [[FPGA vs. Microcontroller]]
 
-## VGA (Video Graphics Array)
+## [[VGA (Video Graphics Array)]]
 
-## Cathode Ray Tube (CRT)
+## [[Cathode Ray Tube (CRT)]]
