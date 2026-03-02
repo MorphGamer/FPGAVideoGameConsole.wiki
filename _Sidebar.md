@@ -1,8 +1,7 @@
 # Wiki Topics
 1. test
 
-<font color="red">This text is red!</font>
-
+$\color{#58A6FF}\textsf{\large&amp;#x24D8;\kern{0.2cm}\normalsize Note}$
 
 ## Overview
 - [[Controller Joystick Communication Protocol]]
