@@ -1,7 +1,6 @@
 # Wiki Topics
 1. test
 
-$\color{#FFFFFF}\textsf{TESTTEST\kern{0.2cm}\normalsize Note}$
 
 ## Overview
 - [[Controller Joystick Communication Protocol]]
