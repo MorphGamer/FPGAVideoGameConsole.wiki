@@ -2,21 +2,6 @@
 1. test
 
 
-## Overview
-- [[Controller Joystick Communication Protocol]]
-- [[FPGA vs. Microcontroller]]
-- [[VGA (Video Graphics Array)]]
-- [[Cathode Ray Tube (CRT)]]
-
-### [[Controller Joystick Communication Protocol]]
-
-### [[FPGA vs. Microcontroller]]
-
-### [[VGA (Video Graphics Array)]]
-
-### [[Cathode Ray Tube (CRT)]]
-
-
 ## [[Controller Joystick Communication Protocol]]
  
 - [Introduction](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/Controller-Joystick-Communication-Protocol#introduction)
