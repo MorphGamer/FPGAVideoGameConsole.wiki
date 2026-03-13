@@ -16,3 +16,5 @@ temporary
 ## Installation
 
 ## Documentation
+
+[↑ Back to Top](#table-of-contents)
