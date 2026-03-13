@@ -21,7 +21,7 @@ temporary
 
 ### References
 
-https://digilent.com/reference/pmod/pmodjstk2/reference-manual
+- https://digilent.com/reference/pmod/pmodjstk2/reference-manual
 
 ---
 
