@@ -18,4 +18,5 @@ testing
 ## Documentation
 
 [← Previous Page](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/VGA-%28Video-Graphics-Array%29)
+
 [↑ Back to Top](#table-of-contents)
