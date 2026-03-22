@@ -31,7 +31,7 @@ For the X-Axis, tilting the joystick to the left represents a value of 0 whereas
 
 ## Timing
 
-In order to properly transmit the data, the embedded PIC16F1618 microcontroller [(Link to Datasheet)](https://www.microchip.com/en-us/product/pic16f1618) needs to have very strict timing requirements.
+In order to properly transmit the data, the embedded [PIC16F1618](https://www.microchip.com/en-us/product/pic16f1618) microcontroller needs to have very strict timing requirements.
 
 ## Installation
 
