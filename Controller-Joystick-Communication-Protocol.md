@@ -41,7 +41,7 @@ In order to properly transmit the data, the embedded [PIC16F1618](https://www.mi
 
 ### References
 
-1. https://digilent.com/reference/pmod/pmodjstk2/reference-manual
+[1] https://digilent.com/reference/pmod/pmodjstk2/reference-manual
 2. https://www.microchip.com/en-us/product/pic16f1618
 
 ---
