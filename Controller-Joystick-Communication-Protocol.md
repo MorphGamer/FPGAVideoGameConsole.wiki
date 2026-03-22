@@ -21,9 +21,17 @@ The joystick communicates with the FPGA board using the SPI protocol with SPI Mo
 
 - Standard Data Packet
 
-The Standard data Packet contains five bits of data.
+The Standard data Packet contains five bytes of data. The Most Significant Byte (MSB) is designated to the command that one would either set or receive information from the joystick. The following four bytes can be used to set any interval values such as the calibration or RGB LED. On the other hand, a user may send a zero for the 1st MSB and 4 dummy bytes in order to receive the standard 5 bytes of data.
 
-## Functionality
+- Extended Data Packet
+
+The Extended Data Packet/Protocol adds on an extra byte or two at the Least Significant Byte (LSB) to the standard data packet in order to allows for more data to be obtained. Some examples include checking the status of the module itself, or obtaining the current calibration values. Using the LSB, one can set both the X and Y-Axis positions for the joystick to be inverted. This would be a good example in case there was a flight sim game where traditionally, the Y-Axis is inverted in order to simulate the control stick of an airplane.
+
+For the X-Axis, tilting the joystick to the left represents a value of 0 whereas tilting to the right represents a value of 1023. This relates to the 10-bits that the ADC can reliably measure. On a similar note, tilting the joystick down for the Y-Axis has a value of 0 whereas tilting it up represents a value of 1023.
+
+## Timing
+
+
 
 ## Installation
 
