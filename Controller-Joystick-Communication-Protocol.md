@@ -19,7 +19,7 @@ The typical recommended operating voltage should be around 3.3V
 
 The joystick communicates with the FPGA board using the SPI protocol with SPI Mode 0. There are mainly two types of data packets that one can use to program the joystick. These are the Standard Data Packet or an Extended Data Packet.
 
-### Standard Data Packet
+- Standard Data Packet
 
 The Standard data Packet contains five bits of data.
 
