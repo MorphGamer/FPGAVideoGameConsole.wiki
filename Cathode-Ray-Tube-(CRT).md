@@ -21,7 +21,7 @@ While not required, this is a great video to have a deeper understanding of [how
 
 ## VGA Timings
 
-Now that 
+Now that there a baseline understanding of how CRTs work, it is much easier to understanding the meaning behind all of these timings. For this project a resolution of 640x480 will be used. The reason for this is that this was a typical resolution used for VGA.
 
 ## Installation
 
