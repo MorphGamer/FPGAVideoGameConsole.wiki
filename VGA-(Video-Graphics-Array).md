@@ -1,11 +1,9 @@
 ## Table of Contents
-- [Introduction](#introduction)
-- [Requirements](#requirements)
-- [Functionality](#functionality)
-- [Installation](#installation)
-- [Documentation](#documentation)
+- [Overview](#overview)
+- [Pin Layout](#pin-layout)
+- [VGA Timings](#vga-timings)
 
-## Introduction
+## Overview
 
 The amount of colors and pixels that the VGA port can display to a monitor are dependent on the capabilities of the FPGA board. For the Basys 3, it has a 12-bit VGA output that is able to handle 4-bits per color. In order to accomplish this, the Basys 3 uses 14 FPGA signals to create a VGA output with all RGB colors and Horizontal Sync and Vertical Sync for the display. [1]
 
