@@ -65,8 +65,6 @@ Turn the Green LED on or off.
 
 - IGNORED: Ignored Bit
 
-## Documentation
-
 [Next Page →](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/FPGA-vs.-Microcontroller)
 
 ### References
