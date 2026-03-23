@@ -1,5 +1,3 @@
-Work in Progress
-
 ## Table of Contents
 - [Introduction](#introduction)
 - [Requirements](#requirements)
