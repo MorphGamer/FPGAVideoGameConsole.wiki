@@ -26,3 +26,15 @@ F
 [↑ Back to Top](#table-of-contents)
 
 ---
+
+---
+
+[↑ Back to Top](#table-of-contents)
+
+---
+
+### References
+
+[1] https://digilent.com/reference/pmod/pmodjstk2/reference-manual
+
+[2] https://www.microchip.com/en-us/product/pic16f1618
