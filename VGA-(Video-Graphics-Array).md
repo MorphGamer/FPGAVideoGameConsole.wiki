@@ -23,11 +23,13 @@ Each of the pins are used in the following manner:
 - Pins 14: Vertical Sync
 - Pin  15: Not Used
 
-## Functionality
+With these pins and the number of bits allocated, there can be 4096 different colors that can be shown on screen.
 
-## Installation
+In order to properly output to the display, a VGA controller unit must be used within the FPGA. In order to do this, the proper timings for the desired resolution need to be set.
 
-## Documentation
+## VGA Timings
+
+In order to understand the timings better, explaining and understanding how the Cathode Ray Tube (CRT) works is important. Follow the next page.
 
 [← Previous Page](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/FPGA-vs.-Microcontroller) [Next Page →](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/Cathode-Ray-Tube-%28CRT%29)
 
