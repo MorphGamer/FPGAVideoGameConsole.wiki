@@ -36,7 +36,7 @@ In order to properly transmit the data, the embedded [PIC16F1618](https://www.mi
 
 There are many commands that can be used for the joystick. Here are just a few examples.
 
-### cmdSetInversion (0x88) -> [1|0|0|0|1|0|INVX|INVY]
+### cmdSetInversion (0x88) → [1|0|0|0|1|0|INVX|INVY]
 
 inverts the X-Axis and/or Y-Axis of the joystick.
 
@@ -52,7 +52,7 @@ inverts the X-Axis and/or Y-Axis of the joystick.
 
 0 = Disable Y-axis Inversion
 
-### cmdSetLed (0x80) -> [1|0|0|0|0|0|IGNORED|LEDST]
+### cmdSetLed (0x80) → [1|0|0|0|0|0|IGNORED|LEDST]
 
 Turn the Green LED on or off.
 
