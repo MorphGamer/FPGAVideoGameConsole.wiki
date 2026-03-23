@@ -34,3 +34,7 @@ Now that there a baseline understanding of how CRTs work, it is much easier to u
 [↑ Back to Top](#table-of-contents)
 
 ---
+
+### References
+
+[1] https://digilent.com/reference/programmable-logic/basys-3/reference-manual#vga_port
