@@ -40,5 +40,3 @@ In order to understand the timings better, explaining and understanding how the 
 ### References
 
 [1] https://digilent.com/reference/programmable-logic/basys-3/reference-manual#vga_port
-
-[2] https://www.microchip.com/en-us/product/pic16f1618
