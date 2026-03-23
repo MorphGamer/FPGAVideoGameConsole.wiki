@@ -1,6 +1,6 @@
 ## Table of Contents
 - [Introduction](#introduction)
-- [Requirements](#requirements)
+- [Communicating with the Joystick](#communicating-with-the-joystick)
 - [Functionality](#functionality)
 - [Installation](#installation)
 - [Documentation](#documentation)
