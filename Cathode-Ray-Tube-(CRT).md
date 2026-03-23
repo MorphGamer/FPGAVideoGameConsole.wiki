@@ -37,4 +37,6 @@ Now that there a baseline understanding of how CRTs work, it is much easier to u
 
 ### References
 
-[1] https://digilent.com/reference/programmable-logic/basys-3/reference-manual#vga_port
+[1] https://digilent.com/reference/programmable-logic/basys-3/reference-manual#how_crt_displays_work-_theory
+
+[2] https://projectf.io/posts/video-timings-vga-720p-1080p/
