@@ -20,3 +20,8 @@
 - [VGA Timings](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/VGA-%28Video-Graphics-Array%29#pin-layout)
 
 ## [[Cathode Ray Tube (CRT)]]
+
+- [Modern Displays act like a CRT
+](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/Cathode-Ray-Tube-%28CRT%29#modern-displays-act-like-a-crt)
+- [How a CRT Works](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/Cathode-Ray-Tube-%28CRT%29#how-a-crt-works)
+- [VGA Timings](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/Cathode-Ray-Tube-%28CRT%29#vga-timings)
