@@ -55,4 +55,8 @@ An FPGA was chosen for this project because
 
 [1] https://digilent.com/shop/basys-3-amd-artix-7-fpga-trainer-board-recommended-for-introductory-users/
 
-[2] https://www.microchip.com/en-us/product/pic16f1618
+[2] https://www.geeksforgeeks.org/computer-organization-architecture/difference-between-fpga-and-microcontroller/
+
+[3] https://www.mclpcb.com/blog/fpga-vs-microcontroller/
+
+[4] https://www.wevolver.com/article/fpga-vs-microcontroller
