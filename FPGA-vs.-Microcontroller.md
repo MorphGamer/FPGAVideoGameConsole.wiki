@@ -41,7 +41,7 @@ A microcontroller is a compact system-on-a-chip (SoC) which includes a processor
 
 ## Why FPGA was Chosen
 
-An FPGA was chosen for this project because 
+An FPGA was chosen for this project because the goal was to develop a retro-style videogame in order to serve as a teaching aid. The project will leverage the benefits of FPGA implementation in order to demonstrate digital logic concepts, with a focus on real-time rendering and low-latency user input. This will ultimately create a complete and reproducible video game console experience.
 
 [← Previous Page](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/Controller-Joystick-Communication-Protocol) [Next Page →](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/VGA-%28Video-Graphics-Array%29)
 
