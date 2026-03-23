@@ -44,11 +44,13 @@ inverts the X-Axis and/or Y-Axis of the joystick.
 - INVX
 
 1 = Enable X-axis Inversion
+
 0 = Disable X-axis Inversion
 
 - INVY
 
 1 = Enable Y-axis Inversion
+
 0 = Disable Y-axis Inversion
 
 ### cmdSetLed (0x80) -> [1|0|0|0|0|0|IGNORED|LEDST]
@@ -58,6 +60,7 @@ Turn the Green LED on or off.
 - LEDST: Green LED On/Off State
 
 1 = Turn on LED
+
 0 = Turn off LED
 
 - IGNORED: Ignored Bit
