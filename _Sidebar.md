@@ -7,7 +7,6 @@
 
 ## [[FPGA vs. Microcontroller]]
 
-## Table of Contents
 - [FPGA](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/FPGA-vs.-Microcontroller#fpga)
 - [Microcontroller](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/FPGA-vs.-Microcontroller#microcontroller)
 - [Similarities](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/FPGA-vs.-Microcontroller#similarities)
