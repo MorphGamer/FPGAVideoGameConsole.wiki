@@ -18,11 +18,30 @@ A Field-Programmable Gate Array (FPGA) is unique in the sense that once the boar
 
 ## Microcontroller
 
+A microcontroller is a compact system-on-a-chip (SoC) which includes a processor, memory, input/output, peripherals, etc. within a single IC chip. Unlike an FPGA this IC chip is fixed once it has been manufactured. It typically uses either C or C++ to execute instructions.
+
+### Advantages of Microcontroller
+- **Sequential Processing:** A microcontroller executes instructions sequentially. In other words, it executes instructions line-by-line rather than all at the same time.
+- **Instruction Set:** Depending on how the Microcontroller was manufactured, they follow a specific instruction set such as ARM Cortex-M, RISC-V, among others.
+- **Low Power Consumption:** Unlike FPGAs, microcontrollers consume less power, which can make them ideal for wearable applications such as a smartwatch in order to retain a longer battery life.
+- **Cost:** They are typically cheaper than an FPGA.
+
 ## Similarities
+
+- Both are designed to interact with sensors with a communication protocol such as I2C, SPI.
+- Both can be used in embedded systems depending on the application.
 
 ## Differences
 
+- FPGAs are programmed at the hardware level.
+- Microcontrollers are programmed at the software level.
+- Due to their reprogrammable nature, FPGAs are much more flexible than a microcontroller in order to reroute high-speed data.
+- Microcontrollers consume less power than FPGAs.
+- FPGAs do not rely on a fixed instruction set.
+
 ## Why FPGA was Chosen
+
+An FPGA was chosen for this project because 
 
 [← Previous Page](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/Controller-Joystick-Communication-Protocol) [Next Page →](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/VGA-%28Video-Graphics-Array%29)
 
