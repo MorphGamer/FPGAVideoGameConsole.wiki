@@ -1,7 +1,5 @@
 ## Table of Contents
-- [Modern Displays act like a CRT
-](#modern-displays-act-like-a-crt
-)
+- [Modern Displays act like a CRT](#modern-displays-act-like-a-crt)
 - [How a CRT Works](#how-a-crt-works)
 - [VGA Timings](#vga-timings)
 
