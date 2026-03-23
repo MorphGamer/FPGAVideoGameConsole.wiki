@@ -15,4 +15,8 @@
 
 ## [[VGA (Video Graphics Array)]]
 
+- [Overview](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/VGA-%28Video-Graphics-Array%29#overview)
+- [Pin Layout](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/VGA-%28Video-Graphics-Array%29#pin-layout)
+- [VGA Timings](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/VGA-%28Video-Graphics-Array%29#pin-layout)
+
 ## [[Cathode Ray Tube (CRT)]]
