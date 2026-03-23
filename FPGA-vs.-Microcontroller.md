@@ -14,7 +14,7 @@ A Field-Programmable Gate Array (FPGA) is unique in the sense that once the boar
 ### Advantages of FPGA
 - **Parallel Processing:** Rather than a microcontroller who executes instructions sequentially, FPGAs execute instructions in parallel. This helps speed up that task that would otherwise be slower on a microcontroller.
 - **Low Latency:** Due to the parallel processing and hardware-level programming, FPGAs can minimize any delays that may occur.
-- **Prototyping:** FPGAs can help prototype an ASIC (Application-Specific Integrated Circuit) Design.
+- **Prototyping:** FPGAs can help prototype an ASIC (Application-Specific Integrated Circuit) Design. [2]
 
 ## Microcontroller
 
@@ -22,7 +22,7 @@ A microcontroller is a compact system-on-a-chip (SoC) which includes a processor
 
 ### Advantages of Microcontroller
 - **Sequential Processing:** A microcontroller executes instructions sequentially. In other words, it executes instructions line-by-line rather than all at the same time.
-- **Instruction Set:** Depending on how the Microcontroller was manufactured, they follow a specific instruction set such as ARM Cortex-M, RISC-V, among others.
+- **Instruction Set:** Depending on how the Microcontroller was manufactured, they follow a specific instruction set such as ARM Cortex-M, RISC-V, among others. [3]
 - **Low Power Consumption:** Unlike FPGAs, microcontrollers consume less power, which can make them ideal for wearable applications such as a smartwatch in order to retain a longer battery life.
 - **Cost:** They are typically cheaper than an FPGA.
 
@@ -37,7 +37,7 @@ A microcontroller is a compact system-on-a-chip (SoC) which includes a processor
 - Microcontrollers are programmed at the software level.
 - Due to their reprogrammable nature, FPGAs are much more flexible than a microcontroller in order to reroute high-speed data.
 - Microcontrollers consume less power than FPGAs.
-- FPGAs do not rely on a fixed instruction set.
+- FPGAs do not rely on a fixed instruction set. [4]
 
 ## Why FPGA was Chosen
 
