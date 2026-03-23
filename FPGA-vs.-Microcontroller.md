@@ -43,11 +43,6 @@ A microcontroller is a compact system-on-a-chip (SoC) which includes a processor
 
 An FPGA was chosen for this project because 
 
-Here is a simple footnote.[^1]
-
-[^1]: My reference.
-
-
 [← Previous Page](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/Controller-Joystick-Communication-Protocol) [Next Page →](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/VGA-%28Video-Graphics-Array%29)
 
 ---
