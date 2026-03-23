@@ -5,9 +5,17 @@
 - [Installation](#installation)
 - [Documentation](#documentation)
 
-## Introduction
+## Modern Displays act like a CRT
 
-## Requirements
+While not in use anymore, in order modern displays to work with HDMI or DisplayPort, they essentially have to preserve the backwards compatibility of how the VGA used to work. In other words, the manner in which images are drawn on screen today is still similar to how CRTs used to display images back then. Even though the images are now digital, they are still in essence drawn like a CRT display would handle them.
+
+## How a CRT Works
+
+A CRT draws an image line-by-line with the electron gun that is located inside the display. However, the electron gun isn't only displaying the viewable screen resolution. In order to stay in sync with itself, it also draws an extra unviewable portion called the blanking interval. Within this blanking interval, signal syncs up with itself. The vertical front/back porch and horizontal back/porch are responsible for maintaining a stable image and drawing "pixels" within the active (viewable) area. The Horizontal Sync denotes a line that has been drawn completely whereas a vertical sync denotes that an entire frame has been drawn. With both the porch and sync, the CRT is able to ensure that the image is stable, centered, and not distorted.
+
+Since all of this takes places outside of the viewable area, this is normally where any extra information is processed such as Closed Captions on top of the image being synced up.
+
+The corporation that normally places the standards for all of these timings is typically [VESA](https://vesa.org/).
 
 ## Functionality
 
