@@ -43,10 +43,6 @@ For Vertical Timings:
 - Retrace Width: 2
 - Maximum value of Horizontal counter: 524
 
-## Installation
-
-## Documentation
-
 [← Previous Page](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/VGA-%28Video-Graphics-Array%29)
 
 ---
