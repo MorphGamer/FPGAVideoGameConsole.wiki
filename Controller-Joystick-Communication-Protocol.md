@@ -31,9 +31,36 @@ For the X-Axis, tilting the joystick to the left represents a value of 0 whereas
 
 ## Timing
 
-In order to properly transmit the data, the embedded [PIC16F1618](https://www.microchip.com/en-us/product/pic16f1618) microcontroller needs to have very strict timing requirements [2]. At least 
+In order to properly transmit the data, the embedded [PIC16F1618](https://www.microchip.com/en-us/product/pic16f1618) microcontroller needs to have very strict timing requirements [2]. Since the SPI protocol is Active Low, At least 15μs must pass before sending any data when the "Chip Select" line is changed from high to low. Once all data is transferred, when the "Chip Select" is set to high, at least 25μs need to pass before it can be lowered again to send data and initiate once more.
 
-## Installation
+## Commands
+
+There are many commands that can be used for the joystick. Here are just a few examples.
+
+### cmdSetInversion (0x88) -> [1|0|0|0|1|0|INVX|INVY]
+
+inverts the X-Axis and/or Y-Axis of the joystick.
+
+- INVX
+
+1 = Enable X-axis Inversion
+0 = Disable X-axis Inversion
+
+- INVY
+
+1 = Enable Y-axis Inversion
+0 = Disable Y-axis Inversion
+
+### cmdSetLed (0x80) -> [1|0|0|0|0|0|IGNORED|LEDST]
+
+Turn the Green LED on or off.
+
+- LEDST: Green LED On/Off State
+
+1 = Turn on LED
+0 = Turn off LED
+
+- IGNORED: Ignored Bit
 
 ## Documentation
 
