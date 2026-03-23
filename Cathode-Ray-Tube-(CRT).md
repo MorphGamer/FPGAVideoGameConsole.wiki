@@ -1,5 +1,3 @@
-testing
-
 ## Table of Contents
 - [Introduction](#introduction)
 - [Requirements](#requirements)
