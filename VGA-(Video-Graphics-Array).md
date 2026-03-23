@@ -24,3 +24,9 @@ The amount of colors and pixels that the VGA port can display to a monitor are d
 [↑ Back to Top](#table-of-contents)
 
 ---
+
+### References
+
+[1] https://digilent.com/reference/programmable-logic/basys-3/reference-manual#vga_port
+
+[2] https://www.microchip.com/en-us/product/pic16f1618
