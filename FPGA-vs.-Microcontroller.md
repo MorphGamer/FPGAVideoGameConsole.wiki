@@ -1,11 +1,11 @@
 While a microcontroller and an FPGA board look similar at first glance, they serve different purposes. There are many reasons why an FPGA was chosen instead of a microcontroller for this project. These are outlined below.
 
 ## Table of Contents
-- [Introduction](#introduction)
-- [Requirements](#requirements)
-- [Functionality](#functionality)
-- [Installation](#installation)
-- [Documentation](#documentation)
+- [FPGA](#FPGA)
+- [Microcontroller](#microcontroller)
+- [Similarities](#similarities)
+- [Differences](#differences)
+- [Why FPGA was Chosen?](#why-fpga-was-chosen?)
 
 ## FPGA
 
