@@ -77,9 +77,3 @@ Turn the Green LED on or off.
 [1] https://digilent.com/reference/pmod/pmodjstk2/reference-manual
 
 [2] https://www.microchip.com/en-us/product/pic16f1618
-
----
-
-[↑ Back to Top](#table-of-contents)
-
----
