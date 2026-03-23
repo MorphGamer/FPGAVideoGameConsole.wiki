@@ -4,10 +4,9 @@
 ## [[Controller Joystick Communication Protocol]]
  
 - [Introduction](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/Controller-Joystick-Communication-Protocol#introduction)
-- [Requirements](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/Controller-Joystick-Communication-Protocol#requirements)
-- [Functionality](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/Controller-Joystick-Communication-Protocol#functionality)
-- [Installation](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/Controller-Joystick-Communication-Protocol#installation)
-- [Documentation](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/Controller-Joystick-Communication-Protocol#documentation)
+- [Communicating with the Joystick](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/Controller-Joystick-Communication-Protocol#communicating-with-the-joystick)
+- [Timing](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/Controller-Joystick-Communication-Protocol#timing)
+- [Commands](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/Controller-Joystick-Communication-Protocol#commands)
 
 ## [[FPGA vs. Microcontroller]]
 
