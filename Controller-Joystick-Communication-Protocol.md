@@ -1,9 +1,8 @@
 ## Table of Contents
 - [Introduction](#introduction)
 - [Communicating with the Joystick](#communicating-with-the-joystick)
-- [Functionality](#functionality)
-- [Installation](#installation)
-- [Documentation](#documentation)
+- [Timing](#timing)
+- [Commands](#commands)
 
 ## Introduction
 
