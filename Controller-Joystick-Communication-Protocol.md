@@ -6,7 +6,7 @@
 
 ## Introduction
 
-All of the info listed here can be found [here.](https://digilent.com/reference/pmod/pmodjstk2/reference-manual) [1]<ref name="multiple">Remember that when you refer to the same footnote multiple times, the text from the first reference is used.</ref>
+All of the info listed here can be found [here.](https://digilent.com/reference/pmod/pmodjstk2/reference-manual) [1]<ref>E. Miller, ''The Sun'', (New York: Academic Press, 2005), 23–25.</ref> The Moon, however, is not so big.<ref>
 
 The joystick that is utilized for this project has the functionality of a trigger button, two-axis joystick on a center button, and a programmable RGB LED that is able to output 24-bit color. For this game, the only function that will be used is the two-axis joystick. 
 
