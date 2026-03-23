@@ -5,7 +5,7 @@ While a microcontroller and an FPGA board look similar at first glance, they ser
 - [Microcontroller](#microcontroller)
 - [Similarities](#similarities)
 - [Differences](#differences)
-- [Why FPGA was Chosen?](#why-fpga-was-chosen?)
+- [Why FPGA was Chosen](#why-fpga-was-chosen)
 
 ## FPGA
 
@@ -17,7 +17,7 @@ F
 
 ## Differences
 
-## Why FPGA was Chosen?
+## Why FPGA was Chosen
 
 [← Previous Page](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/Controller-Joystick-Communication-Protocol) [Next Page →](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/VGA-%28Video-Graphics-Array%29)
 
