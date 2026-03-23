@@ -66,6 +66,12 @@ Turn the Green LED on or off.
 
 [Next Page →](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/FPGA-vs.-Microcontroller)
 
+---
+
+[↑ Back to Top](#table-of-contents)
+
+---
+
 ### References
 
 [1] https://digilent.com/reference/pmod/pmodjstk2/reference-manual
