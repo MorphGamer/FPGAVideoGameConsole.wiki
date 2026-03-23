@@ -17,7 +17,11 @@ Since all of this takes places outside of the viewable area, this is normally wh
 
 The corporation that normally places the standards for all of these timings is typically [VESA](https://vesa.org/).
 
-## Functionality
+While not required, this is a great video to have a deeper understanding of [how CRTs work](https://www.youtube.com/watch?v=l4UgZBs7ZGo).
+
+## VGA Timings
+
+Now that 
 
 ## Installation
 
