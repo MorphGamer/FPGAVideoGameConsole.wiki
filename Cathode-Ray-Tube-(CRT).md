@@ -114,6 +114,7 @@ For Vertical Timings:
 >                     v_count_next = 0;
 >                 else
 >                     v_count_next = v_count_reg + 1;
+> ```
 
 [← Previous Page](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/VGA-%28Video-Graphics-Array%29)
 
