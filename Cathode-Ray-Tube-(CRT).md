@@ -43,8 +43,6 @@ For Vertical Timings:
 
 ## Example Code
 
-Here is an example of how the above VGA timings can be implemented within SystemVerilog:
-
 > [!TIP]
 > 
 > Here is an example of how the above VGA timings can be implemented within SystemVerilog:
