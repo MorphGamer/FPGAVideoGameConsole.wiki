@@ -122,6 +122,14 @@ Both the horizontal and vertical counter need to be contained within a flip-flop
 
 For the Horizontal Counter, whenever the clock is reset, one sets the next horizontal counter to 0. Else, if the register that holds the horizontal counter is at its maximum value (including the front and back porch), then the next horizontal counter is set to 0. Else, it is incremented by 1 from the horizontal counter register that is moving from right to left.
 
+### Vertical Counter
+
+In a similar note, For the Vertical Counter, whenever the clock is reset, one sets the next vertical counter to 0. Else, if the register that holds the horizontal counter is at its maximum value (including the front and back porch), then when the register that holds the vertical counter is at its maximum value, then the next vertical counter it set to 0. Else, it is incremented by 1 from the vertical counter register that is moving from top to bottom.
+
+The vertical counter is a little more involved, but essentially, the vertical counter will only increment by 1 once the horizontal counter has reached its max value (or resolution) to the right most value. Only then will the vertical counter increment by 1 and thus draw the next line.
+
+Once the vertical and horizontal counter have reached the bottom right corner of the image, will they jump back to the top left of the image in order to repeat the process and draw the next frame.
+
 [← Previous Page](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/VGA-%28Video-Graphics-Array%29)
 
 ---
