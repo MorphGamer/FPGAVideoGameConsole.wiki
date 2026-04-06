@@ -6,7 +6,7 @@ If there are people interested in uploading their own games to this repository t
 - Once finished, open a pull request.
 - Once verified, the code can be merged into the main repository to have a collection of games that others can play.  
 
-[← Previous Page](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/VGA-%28Video-Graphics-Array%29)
+[← Previous Page](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/Cathode-Ray-Tube-%28CRT%29)
 
 ---
 
