@@ -18,5 +18,3 @@ If there are people interested in uploading their own games to this repository t
 [↑ Back to Top](#table-of-contents)
 
 ---
-
-### References
