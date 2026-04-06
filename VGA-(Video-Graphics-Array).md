@@ -27,7 +27,7 @@ In order to properly output to the display, a VGA controller unit must be used w
 
 ## VGA Timings
 
-In order to understand the timings better, explaining and understanding how the Cathode Ray Tube (CRT) works is important. Follow the next page.
+In order to understand the timings better, explaining and understanding how the Cathode Ray Tube (CRT) works is important. As an example of how it can be implement within SystemVerilog, see the example code belwo. Follow the next page for more information on how this works.
 
 ```systemverilog
 module vga_controller(
