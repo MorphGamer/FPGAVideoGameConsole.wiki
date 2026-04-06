@@ -41,7 +41,7 @@ For Vertical Timings:
 - Retrace Width: 2
 - Maximum value of Horizontal counter: 524
 
-## Example Code
+## Code Snippet
 
 > [!TIP]
 > 
