@@ -74,6 +74,8 @@ For Vertical Timings:
 >     parameter VMAX = VD+VF+VB+VR-1; // max value of vertical counter = 524   
 > ```
 
+In order to implement both the horizontal and vertical counter for the image to display on a monitor, something like this could be done:
+
 ```systemverilog
     // Register Control
     always @(posedge clk_100MHz or posedge reset)
