@@ -114,25 +114,6 @@ For Vertical Timings:
 >                     v_count_next = 0;
 >                 else
 >                     v_count_next = v_count_reg + 1;
-        
-    // h_sync_next asserted within the horizontal retrace area
-    assign h_sync_next = (h_count_reg >= (HD+HF) && h_count_reg <= (HD+HF+HR-1));
-    
-    // v_sync_next asserted within the vertical retrace area
-    assign v_sync_next = (v_count_reg >= (VD+VF) && v_count_reg <= (VD+VF+VR-1));
-    
-    // Video ON/OFF - only ON while pixel counts are within the display area
-    assign video_on = (h_count_reg < HD) && (v_count_reg < VD); // 0-639 and 0-479 respectively
-            
-    // Outputs
-    assign hsync  = h_sync_reg;
-    assign vsync  = v_sync_reg;
-    assign x      = h_count_reg;
-    assign y      = v_count_reg;
-    assign p_tick = w_25MHz;
-            
-endmodule
-```
 
 [← Previous Page](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/VGA-%28Video-Graphics-Array%29)
 
