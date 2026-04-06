@@ -25,3 +25,6 @@
 - [How a CRT Works](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/Cathode-Ray-Tube-%28CRT%29#how-a-crt-works)
 - [VGA Timings](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/Cathode-Ray-Tube-%28CRT%29#vga-timings)
 - [Code Snippet](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/Cathode-Ray-Tube-(CRT)#code-snippet)
+
+## [[Uploading Code]]
+
