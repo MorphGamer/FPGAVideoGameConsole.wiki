@@ -1,3 +1,8 @@
+## Table of Contents
+- [Sharing Results](#sharing-results)
+
+##Sharing Results
+
 If there are people interested in uploading their own games to this repository to share their games with others, here is how you can do so:
 
 - Fork this repository.
