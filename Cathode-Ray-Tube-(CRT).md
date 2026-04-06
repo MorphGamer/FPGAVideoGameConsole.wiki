@@ -74,44 +74,46 @@ For Vertical Timings:
 >     parameter VMAX = VD+VF+VB+VR-1; // max value of vertical counter = 524   
 > ```
 
-In order to implement both the horizontal and vertical counter for the image to display on a monitor, something like this could be done:
-
-```systemverilog
-    // Register Control
-    always @(posedge clk_100MHz or posedge reset)
-        if(reset) begin
-            v_count_reg <= 0;
-            h_count_reg <= 0;
-            v_sync_reg  <= 1'b0;
-            h_sync_reg  <= 1'b0;
-        end
-        else begin
-            v_count_reg <= v_count_next;
-            h_count_reg <= h_count_next;
-            v_sync_reg  <= v_sync_next;
-            h_sync_reg  <= h_sync_next;
-        end
-         
-    //Logic for horizontal counter
-    always @(posedge w_25MHz or posedge reset)      // pixel tick
-        if(reset)
-            h_count_next = 0;
-        else
-            if(h_count_reg == HMAX)                 // end of horizontal scan
-                h_count_next = 0;
-            else
-                h_count_next = h_count_reg + 1;         
-  
-    // Logic for vertical counter
-    always @(posedge w_25MHz or posedge reset)
-        if(reset)
-            v_count_next = 0;
-        else
-            if(h_count_reg == HMAX)                 // end of horizontal scan
-                if((v_count_reg == VMAX))           // end of vertical scan
-                    v_count_next = 0;
-                else
-                    v_count_next = v_count_reg + 1;
+> [!TIP]
+> 
+> In order to implement both the horizontal and vertical counter for the image to display on a monitor, something like this could be done:
+> 
+> ```systemverilog
+>     // Register Control
+>     always @(posedge clk_100MHz or posedge reset)
+>         if(reset) begin
+>             v_count_reg <= 0;
+>             h_count_reg <= 0;
+>             v_sync_reg  <= 1'b0;
+>             h_sync_reg  <= 1'b0;
+>         end
+>         else begin
+>             v_count_reg <= v_count_next;
+>             h_count_reg <= h_count_next;
+>             v_sync_reg  <= v_sync_next;
+>             h_sync_reg  <= h_sync_next;
+>         end
+>          
+>     //Logic for horizontal counter
+>     always @(posedge w_25MHz or posedge reset)      // pixel tick
+>         if(reset)
+>             h_count_next = 0;
+>         else
+>             if(h_count_reg == HMAX)                 // end of horizontal scan
+>                 h_count_next = 0;
+>             else
+>                 h_count_next = h_count_reg + 1;         
+>   
+>     // Logic for vertical counter
+>     always @(posedge w_25MHz or posedge reset)
+>         if(reset)
+>             v_count_next = 0;
+>         else
+>             if(h_count_reg == HMAX)                 // end of horizontal scan
+>                 if((v_count_reg == VMAX))           // end of vertical scan
+>                     v_count_next = 0;
+>                 else
+>                     v_count_next = v_count_reg + 1;
         
     // h_sync_next asserted within the horizontal retrace area
     assign h_sync_next = (h_count_reg >= (HD+HF) && h_count_reg <= (HD+HF+HR-1));
