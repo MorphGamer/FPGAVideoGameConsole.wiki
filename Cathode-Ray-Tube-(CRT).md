@@ -116,6 +116,12 @@ For Vertical Timings:
 >                     v_count_next = v_count_reg + 1;
 > ```
 
+Both the horizontal and vertical counter need to be contained within a flip-flop that will be able to sync at the rising edge of the clock.
+
+### Horizontal Counter
+
+For the Horizontal Counter, whenever the clock is reset, one sets the next horizontal counter to 0. Else, if the register that holds the horizontal counter is at its maximum value (including the front and back porch), then the next horizontal counter is set to 0. Else, it is incremented by 1 from the horizontal counter register that is moving from right to left.
+
 [← Previous Page](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/VGA-%28Video-Graphics-Array%29)
 
 ---
