@@ -29,7 +29,7 @@ In order to properly output to the display, a VGA controller unit must be used w
 
 In order to understand the timings better, explaining and understanding how the Cathode Ray Tube (CRT) works is important. Follow the next page.
 
-```
+```systemverilog
 module vga_controller(
     input clk_100MHz,   // from Basys 3
     input reset,        // system reset
