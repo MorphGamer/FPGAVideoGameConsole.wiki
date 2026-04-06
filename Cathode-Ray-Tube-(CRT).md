@@ -46,6 +46,9 @@ For Vertical Timings:
 Here is an example of how the above VGA timings can be implemented within SystemVerilog:
 
 > [!TIP]
+> 
+> Here is an example of how the above VGA timings can be implemented within SystemVerilog:
+> 
 > ```systemverilog
 > module vga_controller(
 >     input clk_100MHz,   // from Basys 3
