@@ -131,7 +131,7 @@ The vertical counter is a little more involved, but essentially, the vertical co
 
 Once the vertical and horizontal counter have reached the bottom right corner of the image, will they jump back to the top left of the image in order to repeat the process and draw the next frame.
 
-[← Previous Page](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/VGA-%28Video-Graphics-Array%29)
+[← Previous Page](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/VGA-%28Video-Graphics-Array%29) [Next Page →](https://github.com/MorphGamer/FPGAVideoGameConsole/wiki/Uploading-Code)
 
 ---
 
